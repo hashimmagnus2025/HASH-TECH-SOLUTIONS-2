@@ -30,7 +30,7 @@ function Reg({ x, y }) {
   );
 }
 
-export default function   ueprint() {
+export default function ueprint() {
   return (
     <div
       aria-hidden

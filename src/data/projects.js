@@ -55,12 +55,20 @@ export const demoProjects = [{
   image: "/images/clients/mahjali-size.jpg",
   isDemoContent: true
 }, {
+  id: "maha-properties",
+  title: "Maha Properties",
+  category: "",
+  description: "",
+  details: [],
+  image: "/images/clients/maha_properties.png",
+  isDemoContent: true
+}, {
   id: "sant-krupa-hospital",
   title: "Sant Krupa Hospital",
   category: "",
   description: "",
   details: [],
-  image: "/images/clients/sant-krupa-hospital.webp",
+  image: "",
   isDemoContent: true
 }, {
   id: "usha-hospital",
@@ -68,6 +76,6 @@ export const demoProjects = [{
   category: "",
   description: "",
   details: [],
-  image: "/images/clients/usha-hospital.webp",
+  image: "",
   isDemoContent: true
 }];
