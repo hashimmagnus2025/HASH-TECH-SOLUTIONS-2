@@ -59,8 +59,8 @@ export default function ContactPage({
           </Reveal>
 
           <StaggerGroup className="flex flex-col gap-4">
-            <ContactInfoCard icon={Phone} label="Call" value={company.phoneDisplay} href={`tel:${company.phone}`} />
-            <ContactInfoCard icon={WhatsAppIcon} label="WhatsApp" value={company.phoneDisplay} href={whatsappDigits ? `https://wa.me/${whatsappDigits}` : undefined} external />
+        
+            <ContactInfoCard icon={WhatsAppIcon} label="Call/WhatsApp" value={company.phoneDisplay} href={whatsappDigits ? `https://wa.me/${whatsappDigits}` : undefined} external />
             <ContactInfoCard icon={Mail} label="Email" value={company.email} href={`mailto:${company.email}`} />
             <ContactInfoCard icon={MapPin} label="Address" value={`${company.address.line1.trim()}\n${company.address.line2.trim()}\n${company.address.city}, ${company.address.state.trim()} ${company.address.postalCode}, ${company.address.country}`} />
             <ContactInfoCard icon={Clock} label="Hours" value={company.businessHours} />
